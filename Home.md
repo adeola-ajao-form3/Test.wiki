@@ -65,11 +65,11 @@ Other  | [ITOps](https://github.com/form3tech/incident-response-kit/wiki/Inciden
 * [Trigger:]
 * [Pagerduty alert - DLQ sax-[SERVICE NAME]-internal-events]
 * [Blazemeter Alert]
- * [Subscriptionapi Down](https://github.com/form3tech/Incident-scenarios/wiki/Platform:-Subscriptionapi-down)
+* [Subscriptionapi Down](https://github.com/form3tech/Incident-scenarios/wiki/Platform:-Subscriptionapi-down)
 * [Stuck Payment in DLQ](https://github.com/form3tech/Incident-scenarios/wiki/Stuck-Payments)
 Pagerduty Alert
-Dead Letter Queue alert
-stuck payment platform test for scheme XXXX
+* [Dead Letter Queue alert]
+* [stuck payment platform test for scheme XXXX]
 
 * [Auth0 Issue](https://github.com/form3tech/Incident-scenarios/wiki/Platform:-Auth0-Issue)
 Trigger:
