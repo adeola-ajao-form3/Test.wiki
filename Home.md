@@ -62,9 +62,9 @@ Other  | [ITOps](https://github.com/form3tech/incident-response-kit/wiki/Inciden
 
 ## Platform
 * [Service Failure](https://github.com/form3tech/Incident-scenarios/wiki/Platform:-Service-Failure)
-Trigger:
-·	Pagerduty alert - DLQ sax-[SERVICE NAME]-internal-events
-·	Blazemeter Alert
+* [Trigger:]
+* [Pagerduty alert - DLQ sax-[SERVICE NAME]-internal-events]
+* [Blazemeter Alert]
  * [Subscriptionapi Down](https://github.com/form3tech/Incident-scenarios/wiki/Platform:-Subscriptionapi-down)
 * [Stuck Payment in DLQ](https://github.com/form3tech/Incident-scenarios/wiki/Stuck-Payments)
 Pagerduty Alert
