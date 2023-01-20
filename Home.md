@@ -68,8 +68,8 @@ Trigger:
  * [Subscriptionapi Down](https://github.com/form3tech/Incident-scenarios/wiki/Platform:-Subscriptionapi-down)
 * [Stuck Payment in DLQ](https://github.com/form3tech/Incident-scenarios/wiki/Stuck-Payments)
 Pagerduty Alert
-•	Dead Letter Queue alert
-•	stuck payment platform test for scheme XXXX
+Dead Letter Queue alert
+stuck payment platform test for scheme XXXX
 
 * [Auth0 Issue](https://github.com/form3tech/Incident-scenarios/wiki/Platform:-Auth0-Issue)
 Trigger:
@@ -106,8 +106,8 @@ Trigger:
 Pagerduty Alert - pg_replication_slot_size_too_high
 * [Customer PrivateLink Connection Issue](https://github.com/form3tech/Incident-scenarios/wiki/Platform:-Customer-PrivateLink-Connection-Issue)
 Trigger:
-•	Pagerduty Alert - voicemail from customer
-•	Unable to reach Form3 API via PrivateLink
+*	Pagerduty Alert - voicemail from customer
+*	Unable to reach Form3 API via PrivateLink
 * [DNS Resolution blocked](https://github.com/form3tech/Incident-scenarios/wiki/Platform:-DNS-Resolution-Blocked)
 Trigger:
 •	Notifications in dead letter queue
